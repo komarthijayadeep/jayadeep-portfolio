@@ -4,28 +4,52 @@ import { Award } from "lucide-react";
 const Certifications = () => {
   const certifications = [
     {
-      title: "Full Stack Web Development",
-      provider: "Apna College",
+      title: "Certifed Ethical Hacker V13",
+      provider: "EC-council",
+      date: "Jan 2026",
+      link: "https://drive.google.com/file/d/1SlqSVhmcSKj--yzq8ZGIWh2-vaBzGffV/view?usp=sharing",
+    },
+    {
+      title: "Certified AI Security Specialist",
+      provider: "AMPCUS Cyber",
       date: "Sep 2025",
-      link: "https://drive.google.com/file/d/1QuPNtFLdhZpWgDR6NPcYVJsyyf69UclH/view?usp=sharing",
+      link: "https://drive.google.com/file/d/1M97iicmCNuE2hrQXJ3Le663qXWfnA1ad/view?usp=sharing",
     },
     {
-      title: "Data Structures and Algorithms",
-      provider: "Apna College",
-      date: "Aug 2025",
-      link: "https://drive.google.com/file/d/1QuPNtFLdhZpWgDR6NPcYVJsyyf69UclH/view?usp=sharing",
+      title: "Social Networks",
+      provider: "Nptel",
+      date: "Apr 2025",
+      link: "https://drive.google.com/file/d/1S30MRqmuoxrfkbaGuAfpZUn1oCvh5ArN/view?usp=sharing",
     },
     {
-      title: "Java",
-      provider: "GeeksforGeeks",
-      date: "Nov 2025",
-      link: "#",
+      title: "Peer-to-Peer",
+      provider: "Corsera",
+      date: "Oct 2024",
+      link: "https://drive.google.com/file/d/1cE4q9r7w3iPZtWp8DX8yw3Z3SyL7vHbq/view?usp=sharing",
     },
-    {
-      title: "Postman API Fundamentals",
-      provider: "Postman",
-      date: "2025",
-      link: "https://badges.parchment.com/public/assertions/gBxjtP_SQ1uJJ9vfFHTmgQ?identity__email=annamdevularamana2005%40gmail.com",
+     {
+      title: "CyberSecurity",
+      provider: "Acmegrade",
+      date: "Dec 2024",
+      link: "https://drive.google.com/file/d/1eH2uX-XnrAOtUmCenp18ONEkCUNUmfb1/view?usp=sharing",
+    },
+     {
+      title: "Fundamentals of Network Communication",
+      provider: "Corsera",
+      date: "Sep 2024",
+      link: "https://drive.google.com/file/d/12_N928AFdSeqR32bLePbeJVfkohbX1rb/view?usp=sharing",
+    },
+     {
+      title: "Bits & Bytes",
+      provider: "Corsera",
+      date: "Sep 2024",
+      link: "https://drive.google.com/file/d/17wU4NAd5xUM2l--zAogUElCEcmEl0f-n/view?usp=sharing",
+    },
+     {
+      title: "Ethical Hacking",
+      provider: "Ihack Academy",
+      date: "Feb 2024",
+      link: "https://drive.google.com/file/d/1L1rS6G30L0w_Fx0-0oj1vtz1KFBAt59O/view?usp=sharing",
     },
   ];
 

@@ -4,7 +4,7 @@ import { useState, useEffect } from "react"
 
 const Hero = () => {
   // ✅ Added multiple phrases instead of single fullText
-  const phrases = ["Full-Stack Developer", "Designer", "Problem Solver"]
+  const phrases = ["CyberSecurity Analyst", "Certified Ethical Hacker", "Problem Solver"]
   const [displayText, setDisplayText] = useState("")
   const [phraseIndex, setPhraseIndex] = useState(0) // ✅ Added for tracking which phrase to show
   const [charIndex, setCharIndex] = useState(0) // ✅ Added for character position
@@ -48,21 +48,21 @@ const Hero = () => {
 
   const handleDownloadResume = () => {
     const link = document.createElement("a")
-    link.href = "/CVFINAL.pdf"
-    link.download = "/CVFINAL.pdf"
+    link.href = "/CyberNewCv.pdf"
+    link.download = "/CyberNewCv.pdf"
     link.click()
   }
 
   // Development icons for the orbiting animation
   const devIcons = [
-    { icon: "/images/react.svg", name: "React", delay: "0s" },
-    { icon: "/images/node.svg", name: "Node.js", delay: "0.5s" },
-    { icon: "/images/mongo.svg", name: "MongoDB", delay: "1s" },
-    { icon: "/images/js.svg", name: "JavaScript", delay: "1.5s" },
-    { icon: "/images/tailwind.svg", name: "CSS", delay: "2s" },
-    { icon: "/images/sass.svg", name: "Firebase", delay: "2.5s" },
-    { icon: "/images/next.svg", name: "Next", delay: "3s" },
-    { icon: "/images/mongo.svg", name: "Deploy", delay: "3.5s" },
+    { icon: "/images/linux.png", name: "React", delay: "0s" },
+    { icon: "/images/nmap.png", name: "Node.js", delay: "0.5s" },
+    { icon: "/images/WireShark.png", name: "MongoDB", delay: "1s" },
+    { icon: "/images/meta.png", name: "JavaScript", delay: "1.5s" },
+    { icon: "/images/hydra.png", name: "CSS", delay: "2s" },
+    { icon: "/images/vmware.png", name: "Firebase", delay: "2.5s" },
+    { icon: "/images/Active.png", name: "Next", delay: "3s" },
+    { icon: "/images/Powershell.png", name: "Deploy", delay: "3.5s" },
   ]
 
   return (
@@ -152,7 +152,7 @@ const Hero = () => {
                   Hello, I'm
                 </span>
                 <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent">
-                  Venkata Ramana
+                  Jayadeep
                 </span>
                 {/* <span className="block text-3xl md:text-4xl mt-4 bg-gradient-to-r from-gray-700 to-gray-900 dark:from-gray-300 dark:to-gray-100 bg-clip-text text-transparent">
                   Full-Stack Developer
@@ -180,10 +180,9 @@ const Hero = () => {
                   opacity: Math.max(0, 1 - scrollY * 0.002),
                 }}
               >
-                I craft digital experiences that blend{" "}
-                <span className="text-blue-600 dark:text-blue-400 font-semibold">creativity</span> with{" "}
-                <span className="text-purple-600 dark:text-purple-400 font-semibold">functionality</span>. Specializing
-                in modern web technologies to build solutions that make a difference.
+                Focused on{" "}
+                <span className="text-blue-600 dark:text-blue-400 font-semibold">cybersecurity</span> and{" "}
+                <span className="text-purple-600 dark:text-purple-400 font-semibold">ethical hacking</span>,I work on securing systems, analyzing vulnerabilities, and building a safer digital future.
               </p>
             </div>
 
@@ -326,7 +325,7 @@ const Hero = () => {
                   }}
                 >
                   <img
-                    src= "formal4.png"
+                    src= "pic.jpeg"
                     alt="Venkata Ramana - Full Stack Developer"
                     className="w-full object-cover"
                   />

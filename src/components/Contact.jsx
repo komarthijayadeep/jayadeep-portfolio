@@ -76,7 +76,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="font-medium text-gray-900 dark:text-white">Email</p>
-                    <p className="text-gray-600 dark:text-gray-300">annamdevularamana@gmail.com</p>
+                    <p className="text-gray-600 dark:text-gray-300">komarthijayadeep@gmail.com</p>
                   </div>
                 </div>
 
@@ -98,7 +98,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="font-medium text-gray-900 dark:text-white">Phone</p>
-                    <p className="text-gray-600 dark:text-gray-300">+91 9581486149</p>
+                    <p className="text-gray-600 dark:text-gray-300">+91 9492344198</p>
                   </div>
                 </div>
 
@@ -146,7 +146,7 @@ const Contact = () => {
                           />
                         </svg>
                       ),
-                      href: "https://github.com/Avramana11",
+                      href: "https://github.com/komarthijayadeep",
                       color: "hover:text-gray-900",
                     },
                     {
@@ -168,7 +168,7 @@ const Contact = () => {
                           />
                         </svg>
                       ),
-                      href: "https://www.linkedin.com/in/venkata-ramana-994952288/",
+                      href: "https://www.linkedin.com/in/jayadeepkomarthi/",
                       color: "hover:text-blue-400",
                     },
                   ].map((social, index) => (

@@ -49,7 +49,7 @@ const Navbar = () => {
         {/* Logo */}
         <Link to="/" className="flex items-center">
           <img
-            src="/logo.png"
+            src="/jay.png"
             alt="Logo"
             className="h-10 md:h-12 w-auto object-contain"
           />

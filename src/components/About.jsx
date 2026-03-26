@@ -230,25 +230,18 @@ const About = () => {
         <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-10 text-center">
 
           <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
-            I am a third-year B.Tech student at Lovely Professional University,
-            pursuing a minor in Full-Stack Development. I am passionate about
-            building modern web applications and continuously improving my
-            programming and problem-solving skills.
+            I am a dedicated and detail-oriented cybersecurity student with a strong passion for ethical hacking, vulnerability assessment, and network defense. My journey in cybersecurity is built on a solid foundation in computer networking, supported by certifications from Google, the University of Colorado, and the Certified Ethical Hacker (CEH) certification from EC-Council.
           </p>
 
           <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
-            I primarily work with the MERN stack to develop full-stack web
-            applications. Along with development, I regularly practice Data
-            Structures and Algorithms on LeetCode to strengthen my logical
-            thinking and coding efficiency.
-          </p>
+            I have developed hands-on skills in Vulnerability Assessment and Penetration Testing (VAPT), moving from core security concepts to practical ethical hacking techniques. I am also skilled in Python, which helps me create custom scripts, automate security tasks, and solve security-related problems efficiently.
+            </p>
+            
 
           <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
-            I have built projects such as the Wanderlust Listing Platform,
-            Nursery Website, and applications implementing OWASP Top 10
-            security concepts. My goal is to become a Software Engineer at a
-            good company where I can contribute to building scalable and
-            impactful software solutions.
+            My areas of interest include ethical hacking, network security, vulnerability analysis, and emerging security challenges such as AI and Generative AI systems. As an ISC2 Candidate, I am committed to continuous learning, maintaining strong ethical standards, and growing as a cybersecurity professional.
+
+I am currently seeking internship or entry-level opportunities where I can apply my knowledge, strengthen my practical skills, and contribute to solving real-world cybersecurity challenges.
           </p>
 
         </div>

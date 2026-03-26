@@ -8,11 +8,10 @@ const Footer = () => {
           {/* Brand */}
           <div className="space-y-4">
             <h3 className="text-2xl font-bold bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
-              Venkata Ramana
+              Jayadeep
             </h3>
             <p className="text-gray-400 max-w-sm">
-              Full-stack developer passionate about creating innovative solutions that make a difference in the digital
-              world.
+              Focused on cybersecurity and ethical hacking,I work on securing systems, analyzing vulnerabilities, and building a safer digital future.
             </p>
           </div>
 
@@ -45,7 +44,7 @@ const Footer = () => {
                     d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
                   />
                 </svg>
-                <span>annamdevularamana@gmail.com</span>
+                <span>komarthijayadeep@gmail.com</span>
               </p>
               <p>India,AP</p>
             </div>
@@ -113,7 +112,7 @@ const Footer = () => {
                 clipRule="evenodd"
               />
             </svg>
-            <span>using MERN</span>
+            <span>using React</span>
           </p>
         </div>
       </div>

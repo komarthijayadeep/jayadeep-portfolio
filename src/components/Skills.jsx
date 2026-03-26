@@ -25,7 +25,7 @@ const Skills = () => {
 
   const skillCategories = [
     {
-      title: "Web Special",
+      title: "Tools",
       icon: (
         <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path
@@ -38,12 +38,12 @@ const Skills = () => {
       ),
       bgColor: "bg-gradient-to-br from-blue-500 to-cyan-500",
       skills: [
-        { name: "Next.js", image: "/images/next.svg" },
-        { name: "React.js", image: "/images/react.svg" },
-        { name: "Node.js", image: "/images/node.svg" },
-        { name: "MongoDB", image: "/images/mongo.svg" },
-        { name: "Express.js", image: "/images/express.svg" },
-        { name: "Tailwind CSS", image: "/images/tailwind.svg" },
+        { name: "nmap", image: "/images/nmap.png" },
+        { name: "Wireshark", image: "/images/WireShark.png" },
+        { name: "metaspolit", image: "/images/meta.png" },
+        { name: "Hydra", image: "/images/hydra.png" },
+        { name: "ActiveDirectory", image: "/images/Active.png" },
+        { name: "PowerShell", image: "/images/Powershell.png" },
       ],
     },
     {
@@ -60,7 +60,7 @@ const Skills = () => {
       ),
       bgColor: "bg-gradient-to-br from-purple-500 to-pink-500",
       skills: [
-        { name: "Java", image: "/images/java.png" },
+        { name: "Python", image: "/images/python.png" },
         { name: "C++", image: "/images/cpp.svg" },
         { name: "HTML", image: "/images/html.svg" },
         { name: "CSS", image: "/images/css.svg" },

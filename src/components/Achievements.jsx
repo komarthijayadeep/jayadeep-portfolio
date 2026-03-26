@@ -65,13 +65,29 @@ const Achievements = () => {
             <div className="flex items-center mb-4">
               <Trophy className="w-8 h-8 mr-4 text-yellow-500" />
               <h3 className="text-xl font-bold text-gray-800 dark:text-white">
-                Hackathon Participation – Jan 2025
+                TryHackme
               </h3>
             </div>
 
             <p className="text-gray-600 dark:text-gray-300">
-              Advanced to the final round in Webathon, demonstrating innovative
-              problem-solving skills and teamwork.
+              Successfully completed over 100 hands-on rooms, building practical proficiency with security
+tools (Nmap, Metasploit, Burp Suite)
+            </p>
+          </div>
+
+          {/* hackethics */}
+
+                    <div className="bg-white dark:bg-gray-700 rounded-lg shadow-lg p-6 transform hover:scale-105 transition-transform duration-300">
+            <div className="flex items-center mb-4">
+              <Trophy className="w-8 h-8 mr-4 text-yellow-500" />
+              <h3 className="text-xl font-bold text-gray-800 dark:text-white">
+                Achieved Top 5 ranking in HackEthics Workshop
+              </h3>
+            </div>
+
+            <p className="text-gray-600 dark:text-gray-300">
+              Demonstrated strong technical execution in an Ethical Hacking workshop among 250 participants
+and awarded a Certificate of Merit.
             </p>
           </div>
 
@@ -80,25 +96,23 @@ const Achievements = () => {
             <div className="flex items-center mb-4">
               <Code className="w-8 h-8 mr-4 text-blue-500" />
               <h3 className="text-xl font-bold text-gray-800 dark:text-white">
-                LeetCode Problem Solving
+                School Champion (Sports & Games)
               </h3>
             </div>
 
             <p className="text-gray-600 dark:text-gray-300 mb-4">
-              Maintained a <span className="font-bold text-blue-500">50-day</span> active streak on
-              LeetCode and solved more than{" "}
-              <span className="font-bold text-blue-500">200+</span> algorithmic problems,
-              strengthening my skills in Data Structures, Algorithms, and logical problem solving.
+              Recognized as the school champion in sports and games in 2021 demonstrating leadership, 
+teamwork and commitment
             </p>
 
-            <a
+            {/* <a
               href="https://leetcode.com/u/A_Ramana/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-block bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-600 transition-colors duration-300"
             >
               View LeetCode Profile
-            </a>
+            </a> */}
           </div>
 
         </div>
